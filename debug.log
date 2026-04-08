@@ -1,0 +1,137 @@
+TEST WRITE\n2025-12-20 10:01:25 - Login attempt for: mahasiswa@demo.com
+2025-12-20 10:01:25 - User::login PASSWORD_VERIFY FAILED for: mahasiswa@demo.com
+2025-12-20 10:01:25 - Login FAILED for: mahasiswa@demo.com
+2025-12-20 10:02:02 - Login attempt for: mahasiswa@unimal.ac.id
+2025-12-20 10:02:02 - User::login PASSWORD_VERIFY FAILED for: mahasiswa@unimal.ac.id
+2025-12-20 10:02:02 - Login FAILED for: mahasiswa@unimal.ac.id
+2025-12-20 10:02:34 - Signup attempt for: mahasiswa@unimal.ac.id
+2025-12-20 10:02:34 - Signup FAILED: Password mismatch for mahasiswa@unimal.ac.id
+2025-12-20 14:45:37 - Login attempt for: mahasiswa@demo.com
+2025-12-20 14:45:37 - User::login PASSWORD_VERIFY FAILED for: mahasiswa@demo.com
+2025-12-20 14:45:37 - Login FAILED for: mahasiswa@demo.com
+2025-12-20 14:54:51 - Login attempt for: mahasiswa@demo.com
+2025-12-20 14:54:51 - User::login PASSWORD_VERIFY FAILED for: mahasiswa@demo.com
+2025-12-20 14:54:51 - Login FAILED for: mahasiswa@demo.com
+2025-12-20 14:55:26 - Signup attempt for: mahasiswa@unimal.ac.id
+2025-12-20 14:55:26 - Signup FAILED: Email exists for mahasiswa@unimal.ac.id
+2025-12-20 15:01:29 - Login attempt for: mahasiswa@demo.com
+2025-12-20 15:01:30 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-20 16:12:57 - Login attempt for: mahasiswa@demo.com
+2025-12-20 16:12:57 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-20 17:52:09 - Login attempt for: mahasiswa@demo.com
+2025-12-20 17:52:09 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-21 08:11:49 - Login attempt for: mahasiswa@demo.com
+2025-12-21 08:11:49 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-21 08:43:21 - Login attempt for: mahasiswa@demo.com
+2025-12-21 08:43:21 - User::login PASSWORD_VERIFY FAILED for: mahasiswa@demo.com
+2025-12-21 08:43:21 - Login FAILED for: mahasiswa@demo.com
+2025-12-21 08:53:54 - Signup attempt for: mahasiswa@demo.com
+2025-12-21 08:53:55 - Signup FAILED: Email exists for mahasiswa@demo.com
+2025-12-21 08:58:21 - Signup attempt for: test@demo.com
+2025-12-21 08:58:21 - User::register SUCCESS for: test@demo.com (New ID: 13)
+2025-12-21 08:58:21 - Signup SUCCESS for: test@demo.com
+2025-12-21 11:38:56 - Login attempt for: mahasiswa@demo.com
+2025-12-21 11:38:56 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-22 10:24:49 - Login attempt for: mahasiswa@demo.com
+2025-12-22 10:24:49 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-22 17:28:10 - Login attempt for: mahasiswa@demo.com
+2025-12-22 17:28:10 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-23 06:00:09 - Login attempt for: mahasiswa@demo.com
+2025-12-23 06:00:09 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-23 07:53:42 - Login attempt for: mahasiswa@demo.com
+2025-12-23 07:53:42 - User::login SUCCESS for: mahasiswa@demo.com (ID: 1)
+2025-12-23 08:11:17 - Login attempt for: jaka@123
+2025-12-23 08:11:17 - User::login PASSWORD_VERIFY FAILED for: jaka@123
+2025-12-23 08:11:17 - Login FAILED for: jaka@123
+2025-12-23 08:11:17 - Login attempt for: jaka@123
+2025-12-23 08:11:17 - User::login PASSWORD_VERIFY FAILED for: jaka@123
+2025-12-23 08:11:17 - Login FAILED for: jaka@123
+2025-12-23 08:11:25 - Login attempt for: mahasiswa@demo.com
+2025-12-23 08:11:25 - User::login USER_NOT_FOUND for: mahasiswa@demo.com
+2025-12-23 08:11:25 - Login FAILED for: mahasiswa@demo.com
+2025-12-23 08:13:45 - Login attempt for: mahasiswa@demo.com
+2025-12-23 08:13:45 - User::login USER_NOT_FOUND for: mahasiswa@demo.com
+2025-12-23 08:13:45 - Login FAILED for: mahasiswa@demo.com
+2025-12-23 08:13:54 - Login attempt for: mahasiswa@demo.com
+2025-12-23 08:13:54 - User::login USER_NOT_FOUND for: mahasiswa@demo.com
+2025-12-23 08:13:54 - Login FAILED for: mahasiswa@demo.com
+2025-12-23 08:18:06 - Login attempt for: mahasiswa@demo.com
+2025-12-23 08:18:06 - User::login USER_NOT_FOUND for: mahasiswa@demo.com
+2025-12-23 08:18:06 - Login FAILED for: mahasiswa@demo.com
+2025-12-23 08:18:40 - Signup attempt for: alkausar@gmail.com
+2025-12-23 08:18:40 - User::register SUCCESS for: alkausar@gmail.com (New ID: 14)
+2025-12-23 08:18:40 - Signup SUCCESS for: alkausar@gmail.com
+2025-12-24 20:52:26 - Login attempt for: alkausar@gmail.com
+2025-12-24 20:52:26 - Login attempt for: alkausar@gmail.com
+2025-12-24 20:52:26 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-24 20:52:26 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-24 20:52:27 - Login attempt for: alkausar@gmail.com
+2025-12-24 20:52:27 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-26 11:48:45 - Login attempt for: alkausar@gmail.com
+2025-12-26 11:48:45 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-26 11:48:46 - Login attempt for: alkausar@gmail.com
+2025-12-26 11:48:46 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-26 11:48:46 - Login attempt for: alkausar@gmail.com
+2025-12-26 11:48:46 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-28 07:02:59 - Login attempt for: alkausar@gmail.com
+2025-12-28 07:02:59 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-28 07:03:24 - Login attempt for: alkausar@gmail.com
+2025-12-28 07:03:24 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 09:40:28 - Login attempt for: alkausar@gmail.com
+2025-12-29 09:40:28 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 09:41:17 - Login attempt for: alkausar@gmail.com
+2025-12-29 09:41:18 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 12:17:58 - Login attempt for: alkausar@gmail.com
+2025-12-29 12:17:58 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 12:24:18 - Login attempt for: alkausar@gmail.com
+2025-12-29 12:24:18 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 15:15:29 - Login attempt for: alkausar@gmail.com
+2025-12-29 15:15:29 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 15:21:02 - Login attempt for: alkausar@gmail.com
+2025-12-29 15:21:02 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-29 18:35:08 - Login attempt for: trijakakurniawan1@gmail.com
+2025-12-29 18:35:08 - User::login PASSWORD_VERIFY FAILED for: trijakakurniawan1@gmail.com
+2025-12-29 18:35:08 - Login FAILED for: trijakakurniawan1@gmail.com
+2025-12-29 18:35:44 - Signup attempt for: trijakakurniawan1@gmail.com
+2025-12-29 18:35:44 - Signup FAILED: Email exists for trijakakurniawan1@gmail.com
+2025-12-29 18:36:00 - Login attempt for: trijakakurniawan1@gmail.com
+2025-12-29 18:36:01 - User::login PASSWORD_VERIFY FAILED for: trijakakurniawan1@gmail.com
+2025-12-29 18:36:01 - Login FAILED for: trijakakurniawan1@gmail.com
+2025-12-29 18:36:32 - Signup attempt for: trijakakurniawan1@gmail.com
+2025-12-29 18:36:32 - Signup FAILED: Email exists for trijakakurniawan1@gmail.com
+2025-12-29 18:36:59 - Login attempt for: mahasiswademo@gmail.com
+2025-12-29 18:36:59 - User::login USER_NOT_FOUND for: mahasiswademo@gmail.com
+2025-12-29 18:36:59 - Login FAILED for: mahasiswademo@gmail.com
+2025-12-29 18:38:57 - Login attempt for: mahasiswa@demo.com
+2025-12-29 18:38:57 - User::login USER_NOT_FOUND for: mahasiswa@demo.com
+2025-12-29 18:38:57 - Login FAILED for: mahasiswa@demo.com
+2025-12-29 18:39:34 - Login attempt for: mahasiswa@demo.clm
+2025-12-29 18:39:34 - User::login USER_NOT_FOUND for: mahasiswa@demo.clm
+2025-12-29 18:39:34 - Login FAILED for: mahasiswa@demo.clm
+2025-12-29 18:42:59 - Login attempt for: mahasiswa@demo.com
+2025-12-29 18:42:59 - User::login PASSWORD_VERIFY FAILED for: mahasiswa@demo.com
+2025-12-29 18:42:59 - Login FAILED for: mahasiswa@demo.com
+2025-12-29 18:43:38 - Signup attempt for: BudiUtomo1@gmail.com
+2025-12-29 18:43:38 - User::register SUCCESS for: BudiUtomo1@gmail.com (New ID: 16)
+2025-12-29 18:43:38 - Signup SUCCESS for: BudiUtomo1@gmail.com
+2025-12-30 02:31:49 - Login attempt for: alkausar@gmail.com
+2025-12-30 02:31:49 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-30 02:37:26 - Login attempt for: alkausar@gmail.com
+2025-12-30 02:37:26 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-30 02:57:27 - Login attempt for: alkausar@gmail.com
+2025-12-30 02:57:27 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-30 03:05:12 - Login attempt for: alkausar@gmail.com
+2025-12-30 03:05:12 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-30 03:15:20 - Login attempt for: alkausar@gmail.com
+2025-12-30 03:15:20 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2025-12-30 04:48:04 - Login attempt for: alkausar@gmail.com
+2025-12-30 04:48:04 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2026-03-16 06:24:46 - Login attempt for: jaka@123
+2026-03-16 06:24:46 - User::login PASSWORD_VERIFY FAILED for: jaka@123
+2026-03-16 06:24:46 - Login FAILED for: jaka@123
+2026-03-16 06:25:39 - Signup attempt for: trijakakurniawan1@gmail.com
+2026-03-16 06:25:39 - Signup FAILED: Email exists for trijakakurniawan1@gmail.com
+2026-03-16 06:26:11 - Login attempt for: alkausar@gmail.com
+2026-03-16 06:26:11 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
+2026-03-31 18:02:21 - Login attempt for: alkausar@gmail.com
+2026-03-31 18:02:21 - User::login SUCCESS for: alkausar@gmail.com (ID: 14)
